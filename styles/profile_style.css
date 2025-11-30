@@ -1,0 +1,148 @@
+/* ---------- GENERAL ----------- */
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(-45deg, #222224, #1a1a1c, #121213, #0e0e10);
+    background-size: 400% 400%;
+    animation: gradient 10s ease-in-out infinite;
+    color: #dce3ff;
+    font-family: Arial, sans-serif;
+}
+
+@keyframes gradient {
+    0% { background-position: 0 0; }
+    50% { background-position: 100% 100%; }
+    100% { background-position: 0 0; }
+}
+
+/* ---------- HEADER ----------- */
+header {
+    display: flex;
+    padding: 20px 40px;
+    align-items: left;
+    background: #141414;
+    border-bottom: 1px solid #2a2a2a;
+}
+
+.logo h1 {
+    margin: 5px 0;
+    color: #7ab7ff;
+    font-size: 36px;
+}
+
+.logo p {
+    margin: 0;
+    color: #94c1ff;
+}
+
+/* ---------- PROFILE LAYOUT ----------- */
+
+.profile-container {
+    width: 70%;
+    margin: 40px auto;
+    background: rgba(20,20,20,0.5);
+    padding: 30px;
+    border-radius: 12px;
+    backdrop-filter: blur(4px);
+    box-shadow: 0 0 12px rgba(0,0,0,0.3);
+}
+
+.profile-container h2 {
+    text-align: center;
+    color: #cfe2ff;
+}
+
+/* USER INFO BOX */
+.user-info-box {
+    background: #1b1b1d;
+    padding: 18px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    border: 1px solid #2f2f2f;
+}
+
+/* ---------- CATALOG TABLE ----------- */
+
+.catalog-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+}
+
+.catalog-table th {
+    background: #1f1f1f;
+    padding: 12px;
+    color: #a8c7ff;
+}
+
+.catalog-table td {
+    padding: 12px;
+    border-bottom: 1px solid #2f2f2f;
+}
+
+.cover-img {
+    width: 70px;
+    border-radius: 5px;
+}
+
+/* STATUS TAG */
+.status-tag {
+    padding: 6px 10px;
+    border-radius: 6px;
+    background: #2a2a2d;
+    color: #dce3ff;
+}
+
+/* STATUS DROPDOWN + BUTTON */
+.status-dropdown {
+    padding: 6px;
+    border-radius: 6px;
+    background: #111;
+    color: white;
+    border: 1px solid #3a3a3a;
+}
+
+.update-btn {
+    margin-left: 10px;
+    padding: 6px 12px;
+    background: #4b7bec;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+}
+
+.update-btn:hover {
+    background: #3a6cd9;
+}
+
+/* ---------- BACK BUTTON ----------- */
+.back-btn {
+    display: block;
+    width: 140px;
+    margin: 20px auto;
+    text-align: center;
+    padding: 10px;
+    background: #333;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.back-btn:hover {
+    background: #555;
+}
+
+td * {
+    margin: 0 auto;
+}
+
+
+/* ---------- FOOTER ----------- */
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    background: #141414;
+    text-align: center;
+}
+

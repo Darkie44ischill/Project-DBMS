@@ -1,0 +1,380 @@
+/* ======= GLOBAL THEME ======= */
+body {
+    height: 100vh;
+    background: linear-gradient(-45deg, #222224, #1a1a1c, #121213, #0e0e10);
+    background-size: 400% 400%;
+    animation: gradient 10s ease-in-out infinite;
+    color: #dce3f0; /* soft white-blue */
+    font-family: "Inter", sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+@keyframes gradient {
+    0% {
+        background-position: 0% 0%;
+    }
+
+    50% {
+        background-position: 100% 100%;
+    }
+
+    100% {
+        background-position: 0% 0%;
+    }
+}
+
+/* center box container */
+.auth-container {
+    width: 350px;
+    margin: 80px auto;
+    padding: 30px;
+    background: #141418;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(20, 80, 150, 0.3);
+    text-align: center;
+}
+
+/* headings */
+.auth-container h2 {
+    margin-bottom: 20px;
+    color: #63a4ff; /* starry blue */
+    font-weight: 600;
+}
+
+/* input boxes */
+.auth-container input[type="text"],
+.auth-container input[type="email"],
+.auth-container input[type="password"] {
+    width: 92%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #2d3a55;
+    background: #0c0c0f;
+    border-radius: 8px;
+    color: #dce3f0;
+    font-size: 15px;
+}
+
+/* buttons */
+.auth-container button,
+.auth-container input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background: #1a73e8;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.auth-container button:hover,
+.auth-container input[type="submit"]:hover {
+    background: #4285f4;
+}
+
+/* links */
+.auth-container a {
+    display: block;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #63a4ff;
+    text-decoration: none;
+}
+
+.auth-container a:hover {
+    text-decoration: underline;
+}
+
+
+
+
+/* ADMIN TITLE */
+.admin-title1 {
+    color: #ff6363; /* subtle red tint */
+}
+
+.admin-container {
+    width: 350px;
+    margin: 80px auto;
+    padding: 30px;
+    background: #141418;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(20, 80, 150, 0.3);
+    text-align: center;
+}
+
+/* headings */
+.admin-container h2 {
+    margin-bottom: 20px;
+    color: #ff6363; /* starry blue */
+    font-weight: 600;
+}
+
+/* input boxes */
+.admin-container input[type="text"],
+.admin-container input[type="password"] {
+    width: 92%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #2d3a55;
+    background: #0c0c0f;
+    border-radius: 8px;
+    color: #dce3f0;
+    font-size: 15px;
+}
+
+/* buttons */
+.admin-container button,
+.admin-container input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background: #ff6363;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.admin-container button:hover,
+.admin-container input[type="submit"]:hover {
+    background: #ff6363;
+}
+
+/* links */
+.admin-container a {
+    display: block;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #ff6363;
+    text-decoration: none;
+}
+
+.admin-container a:hover {
+    text-decoration: underline;
+}
+
+/* --- ADMIN DASHBOARD THEME --- */
+.admin-body {
+    background-color: #0d0d0d;     /* Matte black */
+    color: #d0e7ff;               /* Star blue text */
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.admin-title {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 30px;
+    color: #5aaaff;
+}
+
+/* Section wrapper */
+.admin-section {
+    width: 85%;
+    margin: 0 auto 50px auto;
+    padding: 20px;
+    background: #111827;          /* Dark slate */
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(80,130,255,0.3);
+}
+
+/* Section title */
+.section-title {
+    font-size: 24px;
+    color: #84baff;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* Table styling */
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.admin-table th {
+    background: #1e293b;
+    color: #9acbff;
+    padding: 12px;
+    border-bottom: 2px solid #334155;
+}
+
+.admin-table td {
+    padding: 10px;
+    border-bottom: 1px solid #334155;
+}
+
+/* Buttons */
+.approve-btn {
+    padding: 6px 12px;
+    background: #34d399;
+    color: black;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.approve-btn:hover {
+    background: #10b981;
+}
+
+/* Cover image thumbnail */
+.cover-thumb {
+    width: 60px;
+    border-radius: 6px;
+}
+
+/* PDF link */
+.pdf-link {
+    color: #60a5fa;
+}
+
+.pdf-link:hover {
+    text-decoration: underline;
+}
+
+.empty-msg {
+    text-align: center;
+    color: #7f8ea3;
+    margin: 15px;
+}
+
+.form-box input,
+.form-box textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0 20px 0;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+}
+
+.header {
+    width: 100%;
+    padding: 15px 25px;
+    background: #222;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header a {
+    color: #ddd;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+.header a:hover {
+    color: #fff;
+}
+
+.footer {
+    margin-top: 50px;
+    text-align: center;
+    padding: 15px;
+    color: #666;
+}
+
+/* ================================
+   UPLOAD PAGE — FOCUSED STYLES ONLY
+   ================================ */
+
+/* Center everything */
+.upload-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    width: 100%;
+}
+
+/* The form card */
+.upload-box {
+    width: 480px;
+    background: rgba(25, 25, 25, 0.65);
+    padding: 30px;
+    border-radius: 12px;
+    backdrop-filter: blur(6px);
+    box-shadow: 0px 0px 18px rgba(0, 0, 0, 0.35);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Heading */
+.upload-box h2 {
+    text-align: center;
+    margin-bottom: 18px;
+    color: #cfe0ff;
+}
+
+/* Labels */
+.upload-box label {
+    display: block;
+    margin: 12px 0 6px;
+    font-weight: bold;
+    color: #d4ddff;
+}
+
+/* Inputs */
+.upload-box input[type="text"],
+.upload-box input[type="file"],
+.upload-box textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #333;
+    background: #0f0f10;
+    color: #dce3ff;
+}
+
+.upload-box textarea {
+    resize: vertical;
+    height: 110px;
+}
+
+/* Upload button */
+.upload-box button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background: #4b7bec;
+    border: none;
+    color: white;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.upload-box button:hover {
+    background: #6aa2ff;
+}
+
+/* Genre list layout */
+.genre-container {
+    background: rgba(255,255,255,0.03);
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: 1px solid rgba(255,255,255,0.05);
+    max-height: 150px;
+    overflow-y: auto;
+}
+
+.genre-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 6px;
+    font-weight: normal;
+    color: #dde5ff;
+}
+
+.genre-item input {
+    transform: scale(1.1);
+}
+

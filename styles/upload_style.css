@@ -1,0 +1,135 @@
+*{
+	box-sizing: border-box;
+	margin: 0;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(-45deg, #222224, #1a1a1c, #121213, #0e0e10);
+    background-size: 400% 400%;
+    animation: gradient 10s ease-in-out infinite;
+    color: #dce3f0; /* soft white-blue */
+    font-family: "Inter", sans-serif;
+    font-size: 1.125rem;
+    line-height: 1.6;
+    padding-block-start: 10vb;
+}
+
+@keyframes gradient {
+    0% {
+        background-position: 0% 0%;
+    }
+
+    50% {
+        background-position: 100% 100%;
+    }
+
+    100% {
+        background-position: 0% 0%;
+    }
+}
+
+input,
+button,
+textarea,
+select,
+checkbox {
+	font: inherit;
+}
+
+form{
+	display: grid;
+	gap: 1rem;
+}
+
+.form-group {
+	display: grid;
+	gap: 0.5rem;
+}
+
+label {
+	text-transform:uppercase;
+	font-size: 1rem;
+}
+
+input {
+	background: var(--surface-2);
+  	color: var(--text-1);
+  	border: var(--border);
+  	border-radius: 16px;
+  	padding: 1ex 2ex;
+
+	accent-color: var(--accent);
+	
+}
+
+input:not([type="checkbox"]){
+  width: 100%;
+}
+
+:root {
+  --surface-0: hsl(229, 41%, 5%);
+  --surface-1: hsl(229, 25%, 12%);
+  --surface-2: hsl(234, 26%, 16%);
+  --text-1: hsl(229, 12%, 100%);
+  --text-2: hsl(229, 12%, 66%);
+  --required: hsl(321, 32%, 56%);
+  --accent: hsl(262, 84%, 52%);
+  --border: 1px solid hsl(229, 22%, 19%);
+}
+
+.form-group:has(.genre-item) {
+	grid-column: 1/ -1;
+	display: flex;
+	gap: 1ch;
+}
+
+.contact-form button {
+	justify-self: center;
+}
+
+h2 {
+  font-size: 4rem;
+  font-weight: 300;
+  line-height: 1;
+}
+
+a {
+  color: hsl(from var(--accent) h s 80%);
+}
+
+label {
+  text-transform: uppercase;
+  font-size: 1rem;
+}
+
+.genre-item {
+  font-size: 0.925rem;
+  text-transform: revert;
+  line-height: 1.4;
+}
+
+.contact-form {
+  display: grid;
+  gap: 1rem;
+
+  background-color: var(--surface-1);
+  padding: 3rem;
+  border-radius: 24px;
+  width: min(100% - 4rem, 1200px);
+  margin-inline: auto;
+}
+
+button {
+  cursor: pointer;
+  background-color: var(--accent);
+  color: var(--text-1);
+  padding: 1em 1.5em;
+  border: 0;
+  border-radius: 16px;
+
+  &:hover,
+  &:focus-visible {
+    background-color: hsl(from var(--accent) h s 30%);
+  }
+}
